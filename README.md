@@ -31,7 +31,7 @@ Python · TypeScript · FastAPI · React · Three.js · PostgreSQL · Redis · C
 
 Hi, I'm **Yuexuan Li**, a third-year undergraduate student focusing on artificial intelligence, based in Wuhan, China.
 
-**Currently working on:** full-stack web development for 拾光计划 (Shiguang Project).
+**Currently working on:** full-stack web development for 拾光计划.
 
 **Selected projects**
 
